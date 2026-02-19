@@ -1,0 +1,5 @@
+alacritty|.config/alacritty
+nvim|.config/nvim
+oxwm|.config/oxwm
+picom|.config/picom
+rofi|.config/rofi
